@@ -1,0 +1,10 @@
+.boton{
+    background-image: url(Recurso\ 2.png);
+    background-image: center;
+    padding: 20px 100px;
+    margin-left: 200px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    
+}
