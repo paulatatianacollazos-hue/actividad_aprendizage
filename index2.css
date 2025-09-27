@@ -42,11 +42,26 @@ main {
   text-align: center;
 }
 
-section{
-    background-color: ;
-    height: 300px;
-    width: 150px;
+.servicios{
+    background-color: #18c695;
+    height: 450px;
+    width: 250px;
+    position: absolute;
+    border-radius: 10px;
+    text-align: center;
     
+}
+
+.servicios ul a{
+    height: 20px;
+    width: 80%;
+    text-decoration: none;
+    color: black;
+    background-color: #ffffff;
+}
+
+.subservicios a{
+    margin: 10px;
 }
 
 .servicios h2 {
@@ -101,4 +116,16 @@ footer {
     height: 1px;
     width: 100%;
     background-color: black;
+}
+
+.subservicios{
+    height: 40px;
+    width: 80%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    position: relative;
+    left: 20px;
 }

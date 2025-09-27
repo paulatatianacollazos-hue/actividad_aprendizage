@@ -74,7 +74,7 @@ form p{
   display: inline-block;
   width: 16px;
   height: 16px;
-  border: 2px solid #2e8b57;
+  border: 2px solid #18c695;
   border-radius: 2px;
   background: white;
   vertical-align: middle;
@@ -84,5 +84,16 @@ form p{
 
 /* Cuando está seleccionado */
 .checkbox input[type="checkbox"]:checked + label::before {
-  background: #2e8b57;
+  background: #18c695;
 }
+
+.boton{
+    padding: 10px 100px;
+    background-color: #18c695;
+    position: relative;
+    top: 50px;
+    text-decoration: none;
+    color: white;
+
+}
+
