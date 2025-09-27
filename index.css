@@ -53,3 +53,36 @@ form p{
     height: 750px;
     width: 100%;
 }
+
+/* Contenedor */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Ocultamos el checkbox nativo */
+.checkbox input[type="checkbox"] {
+  display: none;
+}
+
+/* Dibujamos un cuadrado personalizado */
+.checkbox label::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #2e8b57;
+  border-radius: 2px;
+  background: white;
+  vertical-align: middle;
+  transition: all 0.2s ease;
+  margin-right: 5px;
+}
+
+/* Cuando está seleccionado */
+.checkbox input[type="checkbox"]:checked + label::before {
+  background: #2e8b57;
+}
