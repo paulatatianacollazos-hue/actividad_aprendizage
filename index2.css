@@ -140,6 +140,11 @@ footer{
     border-radius: 20px;
 }
 
+.texto{
+    font-family: Arial, sans-serif;
+    font-style: italic;
+}
+
 .sublinea{
     height: 1px;
     width: 90%;
