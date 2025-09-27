@@ -7,8 +7,7 @@ body {
 
 /* Header */
 header {
-  background: #2e8b57;
-  color: #fff;
+  color:black;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -28,7 +27,7 @@ nav ul {
 }
 
 nav ul li a {
-  color: #fff;
+  color: black;
   text-decoration: none;
   font-weight: bold;
 }
@@ -43,8 +42,15 @@ main {
   text-align: center;
 }
 
+section{
+    background-color: ;
+    height: 300px;
+    width: 150px;
+    
+}
+
 .servicios h2 {
-  color: #2e8b57;
+  color: white;
 }
 
 .servicios ul {
@@ -62,7 +68,7 @@ main {
 }
 
 .contacto a {
-  color: #2e8b57;
+  color: black;
   font-weight: bold;
   text-decoration: none;
 }
@@ -76,4 +82,23 @@ footer {
   margin-top: 40px;
   font-size: 14px;
   color: #555;
+}
+
+.boton{
+    background-image: url(Recurso\ 2.png);
+    background-image: center;
+    height: 50px;
+    width: 100px;
+    padding: 10px 30px;
+    margin-left: 200px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    position: relative;
+}
+
+.linea{
+    height: 1px;
+    width: 100%;
+    background-color: black;
 }
