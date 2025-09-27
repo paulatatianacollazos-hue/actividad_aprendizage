@@ -47,7 +47,7 @@ main {
     height: 450px;
     width: 250px;
     position: absolute;
-    border-radius: 10px;
+    border-radius: 20px;
     text-align: center;
     
 }
@@ -130,8 +130,19 @@ footer {
     left: 20px;
 }
 
+footer{
+    border: 1px solid black;
+    height: 480px;
+    width: 1000px;
+    position: relative;
+    left: 22%;
+    bottom: 40px;
+    border-radius: 20px;
+}
+
 .sublinea{
     height: 1px;
     width: 90%;
     background-color: #ffffff;
+    margin-left: 10px;
 }
